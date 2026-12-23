@@ -1,0 +1,4 @@
+set,tweets,Religion (0),Gender (1),Race (2),Politics (3),Sports (4),accuracy,balanced accuracy,note
+train,48248,8922 (18.5%),10167 (21.1%),9927 (20.6%),9150 (19.0%),10082 (20.9%),1.0000,1.0000,true labels; model scored on the tweets it was trained on (optimistic)
+CV estimate (per fold),~9650,~1784 (18.5%),~2033 (21.1%),~1985 (20.6%),~1830 (19.0%),~2016 (20.9%),0.9745,0.9740,stratified 5-fold: each fold trains on ~38598 tweets and tests on ~9650 with the same class mix; expected score on the test set
+test,12062,2216 (18.4%),2520 (20.9%),2479 (20.6%),2324 (19.3%),2523 (20.9%),?,?,predicted labels; real score unknown until grading (test labels hidden)

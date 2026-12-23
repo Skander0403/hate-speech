@@ -1,0 +1,4 @@
+set,tweets,Normal (0),Offensive (1),Hate (2),accuracy,balanced accuracy,note
+train,27438,21660 (78.9%),5131 (18.7%),647 (2.4%),0.9344,0.9566,true labels; model scored on the tweets it was trained on (optimistic)
+CV estimate (per fold),~5488,~4332 (78.9%),~1026 (18.7%),~129 (2.4%),0.8623,0.7841,stratified 5-fold: each fold trains on ~21950 tweets and tests on ~5488 with the same class mix; expected score on the test set
+test,6860,5035 (73.4%),1197 (17.4%),628 (9.2%),?,?,predicted labels; real score unknown until grading (test labels hidden)
